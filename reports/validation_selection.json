@@ -1,0 +1,8 @@
+{
+  "champion_model": "svd_mlp_pytorch",
+  "selected_on": "validation_macro_f1",
+  "val_macro_f1": 0.6652492667480342,
+  "val_balanced_acc": 0.7126660681297557,
+  "val_accuracy": 0.7226502311248074,
+  "val_top3_acc": 0.9614791987673343
+}

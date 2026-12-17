@@ -1,0 +1,5 @@
+flowchart LR
+    A[Input Judul & Ringkasan Kuliah] --> B[text_featurizer.joblib: TF-IDF + SVD]
+    B --> C[ONNX Runtime lecture_topic_classifier.onnx]
+    C --> D[Softmax Top-3 Topic Recommendations + Confidence]
+    D --> E[Topic Tagging & Batch CSV Export]

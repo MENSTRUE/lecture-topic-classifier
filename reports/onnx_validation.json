@@ -1,0 +1,15 @@
+{
+  "onnx_file": "lecture_topic_classifier.onnx",
+  "exported_architecture": "svd_mlp_pytorch",
+  "matches_validation_champion": true,
+  "size_bytes": 343381,
+  "size_kb": 343.38,
+  "input_name": "svd_features",
+  "input_type": "float32[batch, 192] (TF-IDF + TruncatedSVD)",
+  "output_names": [
+    "logits"
+  ],
+  "max_abs_diff": 2.980232238769531e-07,
+  "median_ms_cpu": 0.03476449998629505,
+  "passed": true
+}

@@ -1,0 +1,40 @@
+{
+  "total_raw_rows": 115656,
+  "exact_md5_duplicates_removed": 66702,
+  "clean_unique_used": 8651,
+  "num_classes": 12,
+  "classes": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CR",
+    "cs.CV",
+    "cs.HC",
+    "cs.IR",
+    "cs.LG",
+    "cs.NE",
+    "cs.RO",
+    "cs.SE",
+    "stat.ME",
+    "stat.ML"
+  ],
+  "multilabel_pct_in_raw": 37.64,
+  "mean_word_count": 183.6,
+  "by_source": {
+    "arxiv_abstracts_multilabel": 4565,
+    "arxiv_aiml_7700": 4086
+  },
+  "class_counts": {
+    "cs.CV": 1666,
+    "cs.LG": 1666,
+    "stat.ML": 1666,
+    "cs.CL": 1119,
+    "cs.RO": 633,
+    "cs.AI": 555,
+    "cs.NE": 511,
+    "cs.IR": 456,
+    "cs.CR": 149,
+    "cs.SE": 93,
+    "stat.ME": 78,
+    "cs.HC": 59
+  }
+}

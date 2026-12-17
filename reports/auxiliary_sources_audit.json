@@ -1,0 +1,64 @@
+[
+  {
+    "source": "arxiv_abstracts_multilabel",
+    "file": "arxiv_data.csv",
+    "rows": 51774,
+    "columns": [
+      "titles",
+      "summaries",
+      "terms"
+    ],
+    "detected_title_col": "titles",
+    "detected_body_col": "summaries",
+    "detected_label_col": "terms"
+  },
+  {
+    "source": "arxiv_abstracts_multilabel",
+    "file": "arxiv_data_210930-054931.csv",
+    "rows": 56181,
+    "columns": [
+      "terms",
+      "titles",
+      "abstracts"
+    ],
+    "detected_title_col": "titles",
+    "detected_body_col": "abstracts",
+    "detected_label_col": "terms"
+  },
+  {
+    "source": "arxiv_aiml_7700",
+    "file": "arxiv_ai_ml_papers.csv",
+    "rows": 7701,
+    "columns": [
+      "paper_id",
+      "title",
+      "authors",
+      "num_authors",
+      "first_author",
+      "abstract",
+      "abstract_length",
+      "word_count",
+      "primary_category",
+      "all_categories",
+      "num_categories",
+      "submitted_date",
+      "updated_date",
+      "year",
+      "month",
+      "has_journal_ref",
+      "journal_ref",
+      "comment",
+      "has_doi",
+      "doi",
+      "arxiv_url",
+      "pdf_url",
+      "is_large_collaboration",
+      "is_updated",
+      "update_lag_days",
+      "days_since_submission"
+    ],
+    "detected_title_col": "title",
+    "detected_body_col": "abstract",
+    "detected_label_col": "primary_category"
+  }
+]

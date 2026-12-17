@@ -1,0 +1,26 @@
+true_topic,pred_topic,pred_conf,text_snippet
+stat.ML,cs.CV,0.999,Describing Videos by Exploiting Temporal Structure. Recent progress in using recurrent neural networks (RNNs) for image description has motivated the exploration of their applicati
+cs.LG,cs.CV,0.997,"Unsupervised Foveal Vision Neural Networks with Top-Down Attention. Deep learning architectures are an extremely powerful tool for recognizing and classifying images. However, they"
+stat.ML,stat.ME,0.9962,Modeling Massive Spatial Datasets Using a Conjugate Bayesian Linear Regression Framework. Geographic Information Systems (GIS) and related technologies have generated substantial i
+cs.CL,cs.SE,0.9959,"From If-Statements to ML Pipelines: Revisiting Bias in Code-Generation. Prior work evaluates code generation bias primarily through simple conditional statements, which represent o"
+cs.CL,cs.IR,0.9949,Dual-Enhancement Product Bundling: Bridging Interactive Graph and Large Language Model. Product bundling boosts e-commerce revenue by recommending complementary item combinations. 
+stat.ML,cs.NE,0.9949,"mlr3mbo: Bayesian Optimization in R. We present mlr3mbo, a comprehensive and modular toolbox for Bayesian optimization in R. mlr3mbo supports single- and multi-objective optimizati"
+stat.ML,cs.CV,0.9898,"Multi-view Vector-valued Manifold Regularization for Multi-label Image Classification. In computer vision, image datasets used for classification are naturally associated with mult"
+cs.LG,stat.ML,0.9875,"Transforming Gaussian Processes With Normalizing Flows. Gaussian Processes (GPs) can be used as flexible, non-parametric function priors. Inspired by the growing body of work on No"
+cs.CL,cs.CR,0.9872,Adversarial Humanities Benchmark: Results on Stylistic Robustness in Frontier Model Safety. The Adversarial Humanities Benchmark (AHB) evaluates whether model safety refusals survi
+cs.IR,cs.CR,0.9846,Prompt-Unknown Promotion Attacks against LLM-based Sequential Recommender Systems. Large language model-powered sequential recommender systems (LLM-SRSs) have recently demonstrated
+cs.CV,cs.RO,0.9827,"R3D: Revisiting 3D Policy Learning. 3D policy learning promises superior generalization and cross-embodiment transfer, but progress has been hindered by training instabilities and "
+cs.LG,cs.CV,0.9816,Transfer Learning for Ultrasound Tongue Contour Extraction with Different Domains. Medical ultrasound technology is widely used in routine clinical applications such as disease dia
+cs.CL,cs.CR,0.9815,Mechanistic Steering of LLMs Reveals Layer-wise Feature Vulnerabilities in Adversarial Settings. Large language models (LLMs) can still be jailbroken into producing harmful outputs
+stat.ML,stat.ME,0.9782,Beyond Data Splitting: Full-Data Conformal Prediction by Differential Privacy. Privacy protection and uncertainty quantification are increasingly important in data-driven decision 
+stat.ML,stat.ME,0.9781,Nonparametric Regression Discontinuity Designs with Survival Outcomes. Quasi-experimental evaluations are central for generating real-world causal evidence and complementing insigh
+cs.CL,cs.AI,0.9747,Agents Explore but Agents Ignore: LLMs Lack Environmental Curiosity. LLM-based agents are assumed to integrate environmental observations into their reasoning: discovering highly r
+cs.LG,cs.NE,0.9705,Task Agnostic Metrics for Reservoir Computing. Physical reservoir computing is a computational paradigm that enables temporal pattern recognition to be performed directly in physic
+cs.CL,cs.AI,0.969,"Spectral Neuro-Symbolic Reasoning II: Semantic Node Merging, Entailment Filtering, and Knowledge Graph Alignment. This report extends the Spectral Neuro-Symbolic Reasoning (Spectra"
+cs.CL,cs.AI,0.9676,AlphaEval: Evaluating Agents in Production. The rapid deployment of AI agents in commercial settings has outpaced the development of evaluation methodologies that reflect productio
+cs.IR,cs.CL,0.967,Jamendo-MT-QA: A Benchmark for Multi-Track Comparative Music Question Answering. Recent work on music question answering (Music-QA) has primarily focused on single-track understand
+cs.LG,cs.CV,0.9669,"Neural Multisensory Scene Inference. For embodied agents to infer representations of the underlying 3D physical world they inhabit, they should efficiently combine multisensory cue"
+cs.LG,cs.CV,0.9644,Exploiting Clinically Available Delineations for CNN-based Segmentation in Radiotherapy Treatment Planning. Convolutional neural networks (CNNs) have been widely and successfully u
+cs.IR,cs.CL,0.9636,Comparative Analysis of Large Language Models in Generating Telugu Responses for Maternal Health Queries. Large Language Models (LLMs) have been progressively exhibiting there capa
+stat.ML,cs.LG,0.9601,"Importance Weighted Evolution Strategies. Evolution Strategies (ES) emerged as a scalable alternative to popular Reinforcement Learning (RL) techniques, providing an almost perfect"
+stat.ML,cs.LG,0.9536,"Identifying Distinct, Effective Treatments for Acute Hypotension with SODA-RL: Safely Optimized Diverse Accurate Reinforcement Learning. Hypotension in critical care settings is a "
